@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="ru">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   MindWave
+  </title>
+  <link href="styles.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="page-header">
+   <div class="container header-inner">
+    <a class="header-logo animated-link" href="#top">
+     MindWave
+    </a>
+    <button aria-expanded="false" aria-label="Открыть меню" class="menu-button animated-button" type="button">
+     <span>
+     </span>
+     <span>
+     </span>
+     <span>
+     </span>
+    </button>
+    <nav aria-label="Основная навигация" class="header-menu">
+     <a class="animated-link" href="#why">
+      Почему это подходит вам?
+     </a>
+     <a class="animated-link" href="#how">
+      Как это работает?
+     </a>
+     <a class="animated-link" href="#reviews">
+      Отзывы
+     </a>
+    </nav>
+    <a class="header-download-button animated-button" href="#start">
+     Скачать
+    </a>
+   </div>
+   <div class="mobile-menu" id="mobilePanel">
+    <a class="animated-link" href="#why">
+     Почему это подходит вам?
+    </a>
+    <a class="animated-link" href="#how">
+     Как это работает?
+    </a>
+    <a class="animated-link" href="#reviews">
+     Отзывы
+    </a>
+    <a class="animated-link" href="#start">
+     Скачать
+    </a>
+   </div>
+  </header>
+  <main id="top">
+   <section aria-labelledby="hero-title" class="hero-section">
+    <div class="container">
+     <div class="hero-card">
+      <img alt="Анимированная карта знаний MindWave" class="hero-animation" src="statics/opener.gif"/>
+      <h1 class="hero-title" id="hero-title">
+       MindWave
+      </h1>
+      <p class="hero-subtitle">
+       И маленький помощник Вайв
+      </p>
+     </div>
+    </div>
+   </section>
+   <section aria-labelledby="why-title" class="reasons-section section" id="why">
+    <div class="container">
+     <svg aria-hidden="true" class="decor-line reasons-line" viewBox="0 0 1200 900">
+      <path d="M-144 76c229 0 410 93 367 218-35 103-207 71-180-32 22-84 184-138 392-93 165 36 300 136 408 112 127-28 170-174 314-196">
+      </path>
+      <path d="M-78 413c221-58 438 35 512 180 71 139-33 226-102 167-72-62 18-174 195-183 163-9 305 50 455 53">
+      </path>
+     </svg>
+     <h2 id="why-title">
+      Почему MindWave подходит вам?
+     </h2>
+     <div class="reasons-content">
+      <p class="reasons-lead">
+       Мы все разные, но хаос в голове и дефицит глубины объединяют нас всех.
+      </p>
+      <ul class="features-list">
+       <li>
+        Прикрепление оригинальных статей и цитат к каждому блоку.
+       </li>
+       <li>
+        Экспорт в PDF со сносками. Никаких «красивых и бесполезных» схем.
+       </li>
+       <li>
+        ИИ строит связи, но вы можете всё проверять и править.
+       </li>
+       <li>
+        Расскажите ваши идеи, а Вайв сам свяжет их в карту.
+       </li>
+      </ul>
+     </div>
+     <h3>
+      Особенно если вы...
+     </h3>
+     <div class="audience-list">
+      <article class="audience-card">
+       <h4>
+        Преподаватель или тьютор
+       </h4>
+       <img alt="Персонаж Вайв для преподавателя" class="audience-image" src="statics/card-teacher.png"/>
+       <p>
+        Вместо скучных лекций вы даёте интерактивное дерево знаний: новый блок открывается только после мини-теста. В итоге знания остаются надолго, а не выветриваются после экзамена.
+       </p>
+      </article>
+      <article class="audience-card">
+       <h4>
+        Team-lead
+       </h4>
+       <img alt="Персонаж Вайв для team-lead" class="audience-image audience-image-wide" src="statics/card-teamlead.png"/>
+       <p>
+        Одна карта заменяет гору записей: вы сразу видите, как одна задача связана с другой и к чему это ведёт. Прикрепляйте к блокам ссылки на обсуждения или документы.
+       </p>
+      </article>
+      <article class="audience-card">
+       <h4>
+        Любопытный самоучка
+       </h4>
+       <img alt="Персонаж Вайв для самообучения" class="audience-image" src="statics/card-selflearner.png"/>
+       <p>
+        Сгенерируйте карту по нужной теме, где всё разложено по полочкам. Так вы реально запоминаете, а не просто «галочку ставите».
+       </p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section aria-labelledby="how-title" class="work-section section work-demo-section" id="how">
+    <div class="container">
+     <h2 class="work-title" id="how-title">
+      Как это работает?
+     </h2>
+     <div class="work-demo">
+      <div class="work-demo-top">
+       <article class="map-card">
+        <img alt="Создайте карту" class="map-card-image" src="statics/create-map-image.png"/>
+       </article>
+       <article class="manual-card">
+        <svg aria-hidden="true" class="manual-line" preserveAspectRatio="none" viewBox="0 0 992 154">
+         <path d="M0 61.1413C92.6364 61.1413 289.447 5.65962 347 32.1804C418.941 65.3313 282.422 88.0831 379 110.075C477.914 132.599 562.437 99.0902 728 99.0902C893.563 99.0902 967 153.65 967 166" fill="none" stroke="#FEF6F4" stroke-linejoin="round" stroke-width="15">
+         </path>
+        </svg>
+        <h3>
+         В ручную
+        </h3>
+        <p class="manual-description">
+         Карту создаете только вы, самостоятельно
+         <br/>
+         решая чем ее наполнить
+        </p>
+        <p class="manual-step manual-step-one">
+         Создайте рабочую область
+        </p>
+        <p class="manual-step manual-step-two">
+         Добавляйте и заполняйте блоки
+        </p>
+        <p class="manual-step manual-step-three">
+         Создавайте связи и изучайте!
+        </p>
+       </article>
+      </div>
+      <article class="ai-card">
+       <svg aria-hidden="true" class="ai-lines" preserveAspectRatio="none" viewBox="0 0 1327 636">
+        <path d="M0 260C170 260 357 247 455 327C540 397 445 518 586 540C707 559 786 469 955 471C1117 473 1244 544 1310 636" fill="none" stroke="#FEF6F4" stroke-linejoin="round" stroke-width="15">
+        </path>
+        <path d="M465 540C610 606 720 552 875 528C1030 504 1169 534 1308 625" fill="none" stroke="#FEF6F4" stroke-linejoin="round" stroke-width="15">
+        </path>
+       </svg>
+       <div class="ai-heading">
+        <h3>
+         С помощью Вэйва
+        </h3>
+        <p>
+         Вэйв - ваш ИИ помощник
+         <br/>
+         в путешествии к глубинам знаний.
+        </p>
+       </div>
+       <div class="ai-form-block ai-form-map">
+        <h4>
+         Создать карту на основе вашего промта
+        </h4>
+        <div class="form-card form-card-large">
+         <button aria-label="Закрыть" class="form-close-button animated-button" type="button">
+          ×
+         </button>
+         <p class="form-label">
+          Расскажите о вашей идее для карты
+         </p>
+         <div class="form-textarea">
+         </div>
+         <div class="form-counter">
+          0/627
+         </div>
+         <div class="form-options">
+          <div>
+           <b>
+            Выберите тип карты
+           </b>
+           <label class="form-option form-radio-option">
+            <input checked="" name="map-type" type="radio" value="Иерархическая"/>
+            <span>
+             Иерархическая
+            </span>
+           </label>
+           <label class="form-option form-radio-option">
+            <input name="map-type" type="radio" value="Временной график"/>
+            <span>
+             Временной график
+            </span>
+           </label>
+           <label class="form-option form-radio-option">
+            <input name="map-type" type="radio" value="Диаграмма Исикавы"/>
+            <span>
+             Диаграмма Исикавы
+            </span>
+           </label>
+           <label class="form-option form-radio-option">
+            <input name="map-type" type="radio" value="Древовидная"/>
+            <span>
+             Древовидная
+            </span>
+           </label>
+          </div>
+          <div>
+           <b>
+            Выберите категорию
+           </b>
+           <label class="form-option form-checkbox-option">
+            <input checked="" type="checkbox" value="🧠 Наука и образование"/>
+            <span>
+             🧠 Наука и образование
+            </span>
+           </label>
+           <label class="form-option form-checkbox-option">
+            <input type="checkbox" value="🛠️ Профессиональные сферы"/>
+            <span>
+             🛠️ Профессиональные сферы
+            </span>
+           </label>
+           <label class="form-option form-checkbox-option">
+            <input checked="" type="checkbox" value="🎓 Учебные курсы и экзамены"/>
+            <span>
+             🎓 Учебные курсы и экзамены
+            </span>
+           </label>
+           <label class="form-option form-checkbox-option">
+            <input type="checkbox" value="🎨 Искусство и творчество"/>
+            <span>
+             🎨 Искусство и творчество
+            </span>
+           </label>
+           <label class="form-option form-checkbox-option">
+            <input checked="" type="checkbox" value="📜 История и обществознание"/>
+            <span>
+             📜 История и обществознание
+            </span>
+           </label>
+           <label class="form-option form-checkbox-option">
+            <input checked="" type="checkbox" value="💻 IT и технологии"/>
+            <span>
+             💻 IT и технологии
+            </span>
+           </label>
+           <label class="form-option form-checkbox-option">
+            <input checked="" type="checkbox" value="🌍 Языки и лингвистика"/>
+            <span>
+             🌍 Языки и лингвистика
+            </span>
+           </label>
+           <label class="form-option form-checkbox-option">
+            <input type="checkbox" value="🧘 Саморазвитие и продуктивность"/>
+            <span>
+             🧘 Саморазвитие и продуктивность
+            </span>
+           </label>
+          </div>
+         </div>
+         <button class="form-submit-button animated-button" type="button">
+          Создать
+         </button>
+        </div>
+       </div>
+       <div class="ai-form-block ai-form-test">
+        <h4>
+         Создать тест для закрепления знаний
+        </h4>
+        <div class="form-card form-card-small">
+         <button aria-label="Закрыть" class="form-close-button animated-button" type="button">
+          ×
+         </button>
+         <p class="form-label">
+          Какой тест вы хотите пройти?
+         </p>
+         <div class="form-textarea form-test-textarea">
+          Создайте тест на основе одной или нескольких ваших карт
+         </div>
+         <div class="form-counter">
+          0/627
+         </div>
+         <div class="form-select">
+          Выбрать карты для теста
+          <span>
+           ⌄
+          </span>
+         </div>
+         <button class="form-submit-button animated-button" type="button">
+          Создать
+         </button>
+        </div>
+       </div>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section aria-labelledby="reviews-title" class="reviews-section section" id="reviews">
+    <div class="container wide-container">
+     <h2 id="reviews-title">
+      Отзывы
+     </h2>
+    </div>
+    <div aria-label="Отзывы пользователей" class="reviews-slider">
+     <div class="reviews-track">
+      <div class="reviews-list">
+       <article class="review-card">
+        <h4>
+         Сложные темы стали понятнее
+        </h4>
+        <p>
+         Я собираю карту перед каждой новой темой: сразу видно, где база, где примеры и какие связи нужно разобрать глубже. Так учиться намного спокойнее.
+        </p>
+        <div>
+         <b>
+          lina.study
+         </b>
+         <span>
+          ☆ 5/5
+         </span>
+        </div>
+       </article>
+       <article class="review-card">
+        <h4>
+         Не теряю важные мысли
+        </h4>
+        <p>
+         Раньше идеи лежали в разных заметках, а теперь я связываю их в одну карту. Особенно удобно, что к блокам можно прикреплять источники и цитаты.
+        </p>
+        <div>
+         <b>
+          mark_notes
+         </b>
+         <span>
+          ☆ 5/5
+         </span>
+        </div>
+       </article>
+       <article class="review-card">
+        <h4>
+         Помогает готовить занятия
+        </h4>
+        <p>
+         Для лекций делаю не просто конспект, а маршрут по теме. Студентам легче двигаться шаг за шагом и видеть, зачем нужен каждый следующий блок.
+        </p>
+        <div>
+         <b>
+          vera_tutor
+         </b>
+         <span>
+          ☆ 5/5
+         </span>
+        </div>
+       </article>
+       <article class="review-card">
+        <h4>
+         Карта лучше обычного конспекта
+        </h4>
+        <p>
+         Мне нравится, что MindWave показывает не список фактов, а связи между ними. После такой карты проще повторять материал и находить пробелы.
+        </p>
+        <div>
+         <b>
+          tim_graph
+         </b>
+         <span>
+          ☆ 4/5
+         </span>
+        </div>
+       </article>
+       <article class="review-card">
+        <h4>
+         ИИ не мешает думать самому
+        </h4>
+        <p>
+         Вэйв предлагает структуру, но я могу всё поправить под себя. Получается не готовая шпаргалка, а нормальная основа для глубокого разбора.
+        </p>
+        <div>
+         <b>
+          anna_ai
+         </b>
+         <span>
+          ☆ 5/5
+         </span>
+        </div>
+       </article>
+       <article class="review-card">
+        <h4>
+         Удобно для командной работы
+        </h4>
+        <p>
+         Мы используем карты для обсуждения задач: видно, что с чем связано и какие решения уже приняты. Это экономит время на длинных созвонах.
+        </p>
+        <div>
+         <b>
+          den_lead
+         </b>
+         <span>
+          ☆ 5/5
+         </span>
+        </div>
+       </article>
+      </div>
+      <div aria-hidden="true" class="reviews-list">
+       <article class="review-card">
+        <h4>
+         Сложные темы стали понятнее
+        </h4>
+        <p>
+         Я собираю карту перед каждой новой темой: сразу видно, где база, где примеры и какие связи нужно разобрать глубже. Так учиться намного спокойнее.
+        </p>
+        <div>
+         <b>
+          lina.study
+         </b>
+         <span>
+          ☆ 5/5
+         </span>
+        </div>
+       </article>
+       <article class="review-card">
+        <h4>
+         Не теряю важные мысли
+        </h4>
+        <p>
+         Раньше идеи лежали в разных заметках, а теперь я связываю их в одну карту. Особенно удобно, что к блокам можно прикреплять источники и цитаты.
+        </p>
+        <div>
+         <b>
+          mark_notes
+         </b>
+         <span>
+          ☆ 5/5
+         </span>
+        </div>
+       </article>
+       <article class="review-card">
+        <h4>
+         Помогает готовить занятия
+        </h4>
+        <p>
+         Для лекций делаю не просто конспект, а маршрут по теме. Студентам легче двигаться шаг за шагом и видеть, зачем нужен каждый следующий блок.
+        </p>
+        <div>
+         <b>
+          vera_tutor
+         </b>
+         <span>
+          ☆ 5/5
+         </span>
+        </div>
+       </article>
+       <article class="review-card">
+        <h4>
+         Карта лучше обычного конспекта
+        </h4>
+        <p>
+         Мне нравится, что MindWave показывает не список фактов, а связи между ними. После такой карты проще повторять материал и находить пробелы.
+        </p>
+        <div>
+         <b>
+          tim_graph
+         </b>
+         <span>
+          ☆ 4/5
+         </span>
+        </div>
+       </article>
+       <article class="review-card">
+        <h4>
+         ИИ не мешает думать самому
+        </h4>
+        <p>
+         Вэйв предлагает структуру, но я могу всё поправить под себя. Получается не готовая шпаргалка, а нормальная основа для глубокого разбора.
+        </p>
+        <div>
+         <b>
+          anna_ai
+         </b>
+         <span>
+          ☆ 5/5
+         </span>
+        </div>
+       </article>
+       <article class="review-card">
+        <h4>
+         Удобно для командной работы
+        </h4>
+        <p>
+         Мы используем карты для обсуждения задач: видно, что с чем связано и какие решения уже приняты. Это экономит время на длинных созвонах.
+        </p>
+        <div>
+         <b>
+          den_lead
+         </b>
+         <span>
+          ☆ 5/5
+         </span>
+        </div>
+       </article>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section aria-labelledby="start-title" class="start-section" id="start">
+    <div class="container start-content">
+     <h2 id="start-title">
+      Начните погружение прямо сейчас
+     </h2>
+     <img alt="Анимированный Вайв в волнах" class="final-animation" src="statics/fall.gif"/>
+     <a class="main-download-button animated-button" href="#top">
+      Скачать
+     </a>
+     <div class="auth-buttons">
+      <a class="animated-button" href="#">
+       Зарегистрироваться
+      </a>
+      <a class="animated-button" href="#">
+       Войти
+      </a>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="page-footer">
+   <div class="container footer-content">
+    <nav aria-label="Навигация в подвале" class="footer-menu">
+     <a class="animated-link footer-link" href="#top">
+      MindWave
+     </a>
+     <a class="animated-link footer-link" href="#why">
+      Почему это подходит вам?
+     </a>
+     <a class="animated-link footer-link" href="#how">
+      Как это работает?
+     </a>
+     <a class="animated-link footer-link" href="#reviews">
+      Отзывы
+     </a>
+     <a class="animated-link footer-link" href="#start">
+      Скачать
+     </a>
+    </nav>
+    <div aria-hidden="true" class="footer-logo">
+     <img src="statics/logo.png">
+     </img>
+    </div>
+    <div class="footer-documents">
+     <a class="animated-link footer-link" href="mailto:kasatici@gmail.com">
+      kasatici@gmail.com
+     </a>
+     <a class="animated-link footer-link" href="#">
+      Политика конфиденциальности
+     </a>
+     <a class="animated-link footer-link" href="#">
+      Пользовательское соглашение
+     </a>
+    </div>
+    <p class="copyright">
+     © 2025 MindWave. Все права защищены.
+    </p>
+   </div>
+  </footer>
+  <script src="script.js">
+  </script>
+ </body>
+</html>
